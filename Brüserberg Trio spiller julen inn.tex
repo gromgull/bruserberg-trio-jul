@@ -1,17 +1,38 @@
-\documentclass{article}
+\documentclass{report}
 \usepackage{pdfpages}
+\usepackage{fontspec}
+\usepackage[hidelinks]{hyperref}
 
-\title{Brüserberg Trio spiller Julen inn}
+\setmainfont{Edwin}
+
+\title{{\Huge \bfseries Brüserberg Trio\\}  spiller Julen inn}
 
 \begin{document}
 
+\begin{titlepage}
+    \centering % Center all content (title, image, author, etc.)
+
+    % --- TOP SECTION (Title) ---
+    \vspace*{1.5cm} % Add some space from the top of the page
+    {\Huge \bfseries Brüserberg Trio}
+
+    \vspace{0.8cm} % Space between title and subtitle
+
+    {\Large spiller Julen inn}
+
+    \vspace{2cm} % Space between subtitle and picture
+
+    % --- PICTURE INSERTION ---
+    \includegraphics[scale=0.2]{tree.pdf}
+
+    \vspace{1cm}
+    \large 2025
+
+
+\end{titlepage}
+
 \tableofcontents
 
-\addtocontents{toc}{Alle Jahre Wieder}
-\includepdf{Alle_Jahre_Wieder.pdf}
-
-\addtocontents{toc}{Fröhliche Weihnacht Überall}
-\includepdf{Fröhliche_Weihnacht_Überall.pdf}
-
+\input{pages.tex}
 
 \end{document}
